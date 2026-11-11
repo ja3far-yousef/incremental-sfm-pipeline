@@ -72,14 +72,11 @@ This project reconstructs a sparse 3D scene from an image sequence and optionall
 
 ### Sparse Reconstruction
 
-[Input images](./data/images/samples/tawela.jpg) --> [sparse reconstruction](./results/screenshots/tawela1.png), [sparse_screenshots](./results/screenshots/tawela2.png)
+![Input images](./data/images/samples/tawela.jpg) --> ![sparse reconstruction](./results/screenshots/tawela1.png), ![sparse_screenshots](./results/screenshots/tawela2.png)
 
-[Input images](./data/images/samples/statue.jpg) --> [sparse reconstruction](./results/screenshots/statue1.png), [sparse_screenshots](./results/screenshots/statue2.png), [sparse_screenshots](./results/screenshots/statue3.png)
+![Input images](./data/images/samples/statue.jpg) --> ![sparse reconstruction](./results/screenshots/statue1.png), ![sparse_screenshots](./results/screenshots/statue2.png), ![sparse_screenshots](./results/screenshots/statue3.png)
 
 
-### Dense Reconstruction
-
-   - Dense reconstruction results will be added soon.
 
 ---
 
@@ -168,4 +165,3 @@ python main.py --data data/images/etc --intrinsics results/calibration/your_came
 ```
 
 ---
-
